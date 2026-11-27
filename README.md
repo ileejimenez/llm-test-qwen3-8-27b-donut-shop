@@ -4,7 +4,7 @@ A single-page mock website for **Golden Ring Donuts**, a fictional donut shop lo
 
 ## Overview
 
-This project contains a self-contained, single-page website built with plain HTML and CSS. All styling is embedded directly in the `index.html` file via a `<style>` tag, so the page works completely on its own — no external stylesheets, scripts, or dependencies are required.
+This project contains a self-contained, single-page website built with plain HTML and CSS. The markup lives in `index.html` and all styling is kept in `style.css`, linked from the page with a `<link>` tag — no scripts or other dependencies are required.
 
 ## Features
 
@@ -32,7 +32,8 @@ No build step or web server is needed.
 | File | Description |
 |------|-------------|
 | `README.md` | This project description |
-| `index.html` | The complete single-page website |
+| `index.html` | The single-page website (HTML) |
+| `style.css` | All styles for the site |
 
 ---
 
