@@ -1,0 +1,310 @@
+/* ===== Golden Ring Donuts — Site Stylesheet ===== */
+
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --gold: #e8a735;
+  --gold-dark: #c98a1b;
+  --cream: #fff8ec;
+  --chocolate: #4a2c17;
+  --brown: #6b4423;
+  --pink: #f7c8d0;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--chocolate);
+  background-color: var(--cream);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+section {
+  padding: 64px 24px;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+  color: var(--chocolate);
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--brown);
+  margin-bottom: 40px;
+  font-size: 1.05rem;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--white);
+  box-shadow: 0 2px 8px rgba(74, 44, 23, 0.12);
+}
+
+.nav-wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--gold-dark);
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.brand span {
+  color: var(--chocolate);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--brown);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--gold-dark);
+}
+
+/* ===== Hero ===== */
+.hero {
+  background: linear-gradient(135deg, #fff3d6 0%, #ffe4b8 55%, var(--pink) 100%);
+  text-align: center;
+  padding: 96px 24px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  color: var(--chocolate);
+}
+
+.hero p {
+  max-width: 640px;
+  margin: 0 auto 32px;
+  font-size: 1.2rem;
+  color: var(--brown);
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--gold);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 14px 32px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--gold-dark);
+  transform: translateY(-2px);
+}
+
+/* ===== Menu ===== */
+.menu {
+  background-color: var(--white);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.donut-card {
+  background-color: var(--cream);
+  border: 2px solid #f3e2c3;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.donut-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(74, 44, 23, 0.15);
+}
+
+.donut-emoji {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.donut-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+  color: var(--chocolate);
+}
+
+.donut-card p.desc {
+  color: var(--brown);
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.price {
+  display: inline-block;
+  background-color: var(--gold);
+  color: var(--white);
+  font-weight: 700;
+  padding: 6px 18px;
+  border-radius: 999px;
+}
+
+/* ===== About ===== */
+.about {
+  background-color: var(--cream);
+}
+
+.about-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--brown);
+}
+
+.about-content p + p {
+  margin-top: 18px;
+}
+
+/* ===== Hours & Location ===== */
+.info {
+  background-color: var(--white);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.info-card {
+  background-color: var(--cream);
+  border-radius: 16px;
+  padding: 32px 28px;
+  text-align: center;
+  border: 2px solid #f3e2c3;
+}
+
+.info-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  color: var(--gold-dark);
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.hours-table td {
+  padding: 8px 4px;
+  border-bottom: 1px solid #f0ddba;
+  color: var(--brown);
+}
+
+.hours-table tr:last-child td {
+  border-bottom: none;
+}
+
+.hours-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+}
+
+.info-card address {
+  font-style: normal;
+  color: var(--brown);
+  font-size: 1.05rem;
+}
+
+.info-card a {
+  color: var(--gold-dark);
+  font-weight: 600;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: var(--chocolate);
+  color: #f3e2c3;
+  text-align: center;
+  padding: 40px 24px;
+}
+
+footer .brand-footer {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+footer p {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+footer .fine-print {
+  margin-top: 18px;
+  font-size: 0.8rem;
+  color: #c9a97e;
+}
+
+/* ===== Responsive tweaks ===== */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .nav-wrap {
+    justify-content: center;
+    text-align: center;
+  }
+}
